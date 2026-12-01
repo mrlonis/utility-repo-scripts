@@ -206,18 +206,15 @@ markers = {dev = "os_name == \"nt\"", test = "sys_platform == \"win32\""}
 
 [[package]]
 name = "configupdater"
-version = "3.2"
+version = "4.1.1"
 description = "Parser like ConfigParser but for updating configuration files"
 optional = false
-python-versions = ">=3.6"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "ConfigUpdater-3.2-py2.py3-none-any.whl", hash = "sha256:0f65a041627d7693840b4dd743581db4c441c97195298a29d075f91b79539df2"},
-    {file = "ConfigUpdater-3.2.tar.gz", hash = "sha256:9fdac53831c1b062929bf398b649b87ca30e7f1a735f3fbf482072804106306b"},
+    {file = "configupdater-4.1.1-py3-none-any.whl", hash = "sha256:5c1b867ba3cf455b8bec20ff53b36f53f37e3a801cfe7b3373336b968c883059"},
+    {file = "configupdater-4.1.1.tar.gz", hash = "sha256:5e56383fd05367f4204a9d46bf20b1bbb88b45257cb933938ff6f87bc17057e7"},
 ]
-
-[package.extras]
-testing = ["flake8", "pytest", "pytest-cov", "pytest-randomly", "pytest-xdist", "sphinx"]
 
 [[package]]
 name = "coverage"
@@ -1513,4 +1510,4 @@ packaging = ">=24.0"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.14.3"
-content-hash = "f9bb5b0ddfa06e55682a7c9019cb1ea573883eefa1cd22bfd9bf899aa9cbe0ac"
+content-hash = "538ee1b36249cd5352534c5d0032fb0e67a302c244549fd319210b841e3f668f"
