@@ -12,8 +12,8 @@ readme = "README.md"
 packages = [{ include = "src" }]
 
 [tool.poetry.dependencies]
-python = "^3.14.3"
-configupdater = "^3.1.1"
+python = "^3.15.2"
+configupdater = "^4.2"
 ruamel-yaml = "^0.19.1"
 tomlkit = ">=0.14,<0.16"
 

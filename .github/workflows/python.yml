@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  POETRY_VERSION: "2.3.2"
+  POETRY_VERSION: "2.5.3"
   LINT_PATHS: >
     src
     tests
