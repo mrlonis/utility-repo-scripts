@@ -19,13 +19,13 @@ repos:
       - id: prettier
         args: [--write, --config=.prettierrc]
   - repo: https://github.com/pycqa/isort
-    rev: 9.0.0a3
+    rev: 10.0.0b3
     hooks:
       - id: isort
         name: isort (python)
         args: [--settings-file=pyproject.toml] # Configure in pyproject.toml
   - repo: https://github.com/psf/black
-    rev: 26.5.1
+    rev: 26.12.0
     hooks:
       - id: black # Configure in pyproject.toml
   - repo: local
@@ -37,7 +37,7 @@ repos:
         types: [python]
         args: [pylint, -v, --rcfile=.pylintrc]
   - repo: https://github.com/pycqa/flake8
-    rev: 7.3.0
+    rev: 7.5.0
     hooks:
       - id: flake8
         args: [--config=.flake8]

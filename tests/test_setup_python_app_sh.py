@@ -415,16 +415,16 @@ def test_setup_python_app_poetry_happy_path_uses_mocked_tools(tmp_path: Path) ->
     assert (project_dir / ".venv" / "bin" / "activate").exists()
     assert (project_dir / ".vscode" / "settings.json").exists()
     assert (project_dir / ".vscode" / "launch.json").read_text(encoding="utf-8") == '{"version":"sample"}\n'
-    assert (project_dir / ".python-version").read_text(encoding="utf-8").strip() == "3.14.3"
+    assert (project_dir / ".python-version").read_text(encoding="utf-8").strip() == "3.15.2"
     custom_script = home_dir / ".python_after_setup.sh"
     assert custom_script.exists()
     assert os.access(custom_script, os.X_OK)
 
-    assert "pyenv install -s 3.14.3" in calls
-    assert "pyenv local 3.14.3" in calls
+    assert "pyenv install -s 3.15.2" in calls
+    assert "pyenv local 3.15.2" in calls
     assert "pyenv which python" in calls
     assert f"python -m venv {project_dir / '.venv'}" in calls
-    assert "pyenv virtualenv -f 3.14.3 sample-project" not in calls
+    assert "pyenv virtualenv -f 3.15.2 sample-project" not in calls
     assert "pyenv virtualenv-delete -f sample-project" not in calls
     assert "poetry env remove --all" not in calls
     assert "poetry sync" in calls
@@ -460,7 +460,7 @@ def test_setup_python_app_uv_happy_path_uses_pyproject_sync(tmp_path: Path) -> N
     assert result.returncode == 0
     assert "Project setup complete" in result.stdout
     assert (project_dir / ".venv" / "bin" / "activate").exists()
-    assert "pyenv install -s 3.14.3" in calls
+    assert "pyenv install -s 3.15.2" in calls
     assert f"python -m venv {project_dir / '.venv'}" in calls
     assert "uv sync" in calls
     assert "uv pip sync" not in calls
