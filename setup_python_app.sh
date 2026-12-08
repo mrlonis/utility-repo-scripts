@@ -24,7 +24,7 @@ source "$script_dir"/scripts/functions.sh "$@"
 #region Process CLI Options
 debug=0
 rebuild_venv=0
-python_version="3.14.3"
+python_version="3.15.2"
 package_manager="poetry"
 is_package=0
 include_jumanji_house=1
@@ -44,7 +44,7 @@ pre_commit_pylint_entry_prefix="utility-repo-scripts/"
 
 while getopts dr:-: OPT; do
 	# support long options: https://stackoverflow.com/a/28466267/519360
-	if [ "$OPT" = "-" ]; then  # long option: reformulate OPT and OPTARG
+	if [ "$OPT" = "-" ]; then # long option: reformulate OPT and OPTARG
 		OPT="${OPTARG%%=*}"       # extract long option name
 		OPTARG="${OPTARG#"$OPT"}" # extract long option argument (may be empty)
 		OPTARG="${OPTARG#=}"      # if long option argument, remove assigning `=`
