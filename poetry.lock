@@ -1043,14 +1043,14 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pylint"
-version = "4.2.0b1"
+version = "4.2.0"
 description = "python code static checker"
 optional = false
 python-versions = ">=3.11.0"
 groups = ["test"]
 files = [
-    {file = "pylint-4.2.0b1-py3-none-any.whl", hash = "sha256:e9eb502e3b1151547d09d4e72a7baaaa91804ca7f235d2739573063c9e1e28bf"},
-    {file = "pylint-4.2.0b1.tar.gz", hash = "sha256:b898fde49b5ac33475670a9bc89a1b54d34bc9758b469fa9ee55d715684083ed"},
+    {file = "pylint-4.2.0-py3-none-any.whl", hash = "sha256:a27a8965acb8192949c409a144dec02b59d33c274f9637be8aa0f01bc8a6aed5"},
+    {file = "pylint-4.2.0.tar.gz", hash = "sha256:6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2"},
 ]
 
 [package.dependencies]
