@@ -73,7 +73,7 @@ version = "4.4.1"
 description = "An abstract syntax tree for Python with inference support."
 optional = false
 python-versions = ">=3.11.0"
-groups = ["dev", "test"]
+groups = ["test"]
 files = [
     {file = "astroid-4.4.1-py3-none-any.whl", hash = "sha256:0f15267ff8cc4b99161b46e610303f600d2b0525dc1ff06e9d0f1d725b38f4e8"},
     {file = "astroid-4.4.1.tar.gz", hash = "sha256:952df3bf8027f232a88cbb723d76add49f3f1a6a6876052489154b835095c82b"},
@@ -1043,14 +1043,14 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pylint"
-version = "4.2.0b1"
+version = "4.2.0"
 description = "python code static checker"
 optional = false
 python-versions = ">=3.11.0"
 groups = ["test"]
 files = [
-    {file = "pylint-4.2.0b1-py3-none-any.whl", hash = "sha256:e9eb502e3b1151547d09d4e72a7baaaa91804ca7f235d2739573063c9e1e28bf"},
-    {file = "pylint-4.2.0b1.tar.gz", hash = "sha256:b898fde49b5ac33475670a9bc89a1b54d34bc9758b469fa9ee55d715684083ed"},
+    {file = "pylint-4.2.0-py3-none-any.whl", hash = "sha256:a27a8965acb8192949c409a144dec02b59d33c274f9637be8aa0f01bc8a6aed5"},
+    {file = "pylint-4.2.0.tar.gz", hash = "sha256:6549f5534b6236aaa0848657a049b1a87cf95613f2bc7927aeb8301f744307d2"},
 ]
 
 [package.dependencies]
